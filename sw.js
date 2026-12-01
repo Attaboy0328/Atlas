@@ -1,4 +1,4 @@
-const CACHE_NAME = "atlas-v72";
+const CACHE_NAME = "atlas-v73";
 const PRECACHE = [
   "./",
   "./index.html",
